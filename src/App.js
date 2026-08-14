@@ -409,7 +409,7 @@ export default function App() {
         <div className="nav-container">
           <a href="#home" className="nav-logo" onClick={closeMenu}>
             <span className="logo-mark">LK</span>
-            <span className="logo-text">Lakshman Kumar</span>
+            <span className="logo-text">Lakshmankumar</span>
           </a>
 
           <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
@@ -455,7 +455,7 @@ export default function App() {
               <p className="hero-greeting">
                 <span className="wave">👋</span> Hello, I'm
               </p>
-              <h1 className="hero-name">Lakshman Kumar Kolukulapalli</h1>
+              <h1 className="hero-name">Lakshmankumar Kolukulapalli</h1>
               <h2 className="hero-role">
                 <span className="role-text">{role}</span>
                 <span className="cursor-blink">|</span>
@@ -493,7 +493,7 @@ export default function App() {
             <div className="hero-visual">
               <div className="profile-ring">
                 <div className="profile-glow" />
-                <div className="profile-monogram" aria-label="Lakshman Kumar" />
+                <div className="profile-monogram" aria-label="Lakshmankumar" />
               </div>
               <span className="badge badge-1"><FaChartColumn style={{ color: "#f2c811" }} /> Power BI</span>
               <span className="badge badge-2"><FaDatabase style={{ color: "#38bdf8" }} /> SQL</span>
@@ -727,7 +727,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p className="footer-name">Lakshman Kumar Kolukulapalli</p>
+        <p className="footer-name">Lakshmankumar Kolukulapalli</p>
         <p className="footer-note">
           Data Analyst · BI &amp; Analytics · &copy; {new Date().getFullYear()} · All rights reserved.
         </p>
