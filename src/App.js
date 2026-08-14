@@ -493,7 +493,11 @@ export default function App() {
             <div className="hero-visual">
               <div className="profile-ring">
                 <div className="profile-glow" />
-                <div className="profile-monogram" aria-label="Lakshmankumar" />
+                <img
+  src={process.env.PUBLIC_URL + "/assets/profile.png"}
+  alt="Lakshman Kumar Kolukulapalli"
+  className="profile-img"
+/>
               </div>
               <span className="badge badge-1"><FaChartColumn style={{ color: "#f2c811" }} /> Power BI</span>
               <span className="badge badge-2"><FaDatabase style={{ color: "#38bdf8" }} /> SQL</span>
