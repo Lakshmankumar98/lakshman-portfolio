@@ -495,7 +495,7 @@ export default function App() {
                 <div className="profile-glow" />
                 <img
   src={process.env.PUBLIC_URL + "/assets/profile.png"}
-  alt="Lakshman Kumar Kolukulapalli"
+  alt="Lakshmankumar Kolukulapalli"
   className="profile-img"
 />
               </div>
