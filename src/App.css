@@ -1695,3 +1695,5 @@ body.light-theme .timeline-tags span {
 @media (max-width: 420px) {
   .contact-value { font-size: 0.88rem; }
 }
+
+.edu-card .training-title { margin: 20px 0 6px; }

@@ -72,7 +72,7 @@ All content lives in **`src/App.js`** near the top (plain JS arrays):
 | `SKILLS` | Expertise category cards |
 | `EXPERIENCE` | Career timeline |
 | `PROJECTS` | Platform-module cards |
-| `EDUCATION` / `CERTIFICATIONS` | Background section |
+| `EDUCATION` / `CERTIFICATIONS` / `TRAINING` | Background section |
 | `CONTACTS` | Email, phone, LinkedIn, location |
 
 Other files:

@@ -217,6 +217,12 @@ const CERTIFICATIONS = [
   "Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)",
 ];
 
+// Course completions, listed apart from exam-based certifications
+const TRAINING = [
+  "HIPAA Privacy Rule for Business Associates (Skillsets Online, Jun 2026)",
+  "HIPAA Security Rule for Business Associates (Skillsets Online, Jun 2026)",
+];
+
 const EMAIL = "lakshmande1190@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/lakshmande";
 
@@ -734,6 +740,12 @@ export default function App() {
               <div className="edu-card">
                 <ul className="cert-list">
                   {CERTIFICATIONS.map((c) => (
+                    <li key={c}><FaCircleCheck /> {c}</li>
+                  ))}
+                </ul>
+                <h4 className="training-title">Training</h4>
+                <ul className="cert-list">
+                  {TRAINING.map((c) => (
                     <li key={c}><FaCircleCheck /> {c}</li>
                   ))}
                 </ul>
