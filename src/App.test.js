@@ -3,7 +3,7 @@ import App from "./App";
 
 test("renders the name in the hero", () => {
   render(<App />);
-  const nameElements = screen.getAllByText(/Lakshman Kumar Kolukulapalli/i);
+  const nameElements = screen.getAllByText(/Lakshmankumar Kolukulapalli/i);
   expect(nameElements.length).toBeGreaterThan(0);
 });
 

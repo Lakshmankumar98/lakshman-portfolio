@@ -1,4 +1,4 @@
-# Lakshman Kumar Kolukulapalli: Portfolio
+# Lakshmankumar Kolukulapalli: Portfolio
 
 A premium, animated single-page portfolio for a **Data Engineer**,
 built with **React** (Create React App). Violet-indigo-cyan data-viz theme, dark/light mode,
