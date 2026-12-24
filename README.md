@@ -1,6 +1,6 @@
 # Lakshman Kumar Kolukulapalli: Portfolio
 
-A premium, animated single-page portfolio for a **Data Analyst**,
+A premium, animated single-page portfolio for a **Data Engineer**,
 built with **React** (Create React App). Violet-indigo-cyan data-viz theme, dark/light mode,
 scroll animations, cursor spotlight, typewriter role, big scale-metric stats, self-hosted
 fonts/icons, SEO structured data, and security hardening (CSP, anti-clickjacking).
@@ -80,9 +80,8 @@ Other files:
 - **`public/og-image.png`**: social share card (1200×630)
 - **`src/App.css`**: theme colors are CSS variables at the very top
 
-> ⚠️ **Verify before sharing:** The project "Details" links point to LinkedIn as a
-> placeholder. The resume PDF included here is a generated text version: replace it with
-> Lakshman's real formatted resume.
+> Add a GitHub or demo URL to a project's `code` or `demo` field in `PROJECTS` to show its button.
+> The site URL in `public/index.html` (`og:url`, `og:image`) must match where the site is hosted.
 
 ---
 
